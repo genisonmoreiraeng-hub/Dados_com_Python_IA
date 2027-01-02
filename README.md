@@ -42,21 +42,18 @@ O arquivo utilizado é `data/sales.csv`.
 ├── main.py
 ├── .env.example
 ├── .gitignore
+├── requirements.txt
 └── README.md
 ```
 
 ## Instalação
 
-Com Python 3.13 disponível:
+Crie um ambiente virtual e instale as dependências:
 
-```powershell
-python -m pip install --break-system-packages pandas streamlit plotly python-dotenv openai
-```
-
-No ambiente configurado neste projeto, o executável usado foi:
-
-```text
-C:\Users\user\AppData\Roaming\uv\python\cpython-3.13.5-windows-x86_64-none\python.exe
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
 ## Configuração do OpenRouter
@@ -78,11 +75,6 @@ Comando padrão:
 streamlit run main.py
 ```
 
-Com o executável Python 3.13.5:
-
-```powershell
-C:\Users\user\AppData\Roaming\uv\python\cpython-3.13.5-windows-x86_64-none\python.exe -m streamlit run main.py
-```
 
 Abrir o menu “Dashboard de Vendas” não faz chamadas à API de IA.
 
@@ -135,5 +127,5 @@ O Chat com os Dados retornou exatamente o mesmo valor de receita total calculado
 Execute com Python 3.13.5:
 
 ```powershell
-C:\Users\user\AppData\Roaming\uv\python\cpython-3.13.5-windows-x86_64-none\python.exe -m unittest discover -s tests -v
+python -m unittest discover -s tests -v
 ```
